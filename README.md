@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="Safeflow-Sentinel — Project Banner" />
+</p>
+
 # SafeFlow Sentinel
 
 ## Detailed Summary
