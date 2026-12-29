@@ -1,4 +1,27 @@
-# Safeflow-Sentinel
+# SafeFlow Sentinel
 
-![p1](https://github.com/Dinesh123207/Safeflow-Sentinel/assets/66234432/8c4f8df1-873b-4618-84ea-698c74334d27)
-![p2](https://github.com/Dinesh123207/Safeflow-Sentinel/assets/66234432/687dd42e-66f1-4088-8f51-4e4472b78dc8)
+## Detailed Summary
+
+Dual-node embedded C++ safety monitoring prototype consisting of dedicated **supervisor** (`supervisor device.cpp`) and **worker** (`worker device.cpp`) firmware sketches.
+
+## Architecture / Flow Diagram
+
+```mermaid
+flowchart LR
+  W["Worker Node Firmware (worker device.cpp)"] -->|"Telemetry / Alert Signal"| S["Supervisor Node Firmware (supervisor device.cpp)"]
+  S --> ACT["Local Monitoring / Alert Action"]
+```
+
+## Process Flow
+
+```mermaid
+flowchart LR
+  A["1. Worker device monitors status/conditions"] --> B["2. Transmits signal to supervisor node"]
+  B --> C["3. Supervisor evaluates & raises alert if triggered"]
+```
+
+## Tech Stack
+
+| Layer | Technology |
+| :--- | :--- |
+| **Firmware** | C++ (embedded dual-device sketches) |
